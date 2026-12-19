@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 
 const ONGOING_TITLE = "Ongoing Projects — Lokra Infra | Current Work By Area";
 const ONGOING_DESCRIPTION =
-  "Lokra Infra publishes its ongoing projects at area level only — Kundrathur, Manali, Red Hills, Kelambakkam, Minjur, and Guduvanchery. Project details stay private and are discussed directly. See completed work or talk to our team.";
+  "Lokra Infra publishes its ongoing projects at area level only — Varadharajapuram, Puzhal, Mannivakkam, Mambakkam, Ambattur, Guduvanchery, and Vengavasal. Project details stay private and are discussed directly. See completed work or talk to our team.";
 
 export const metadata: Metadata = {
   title: ONGOING_TITLE,
@@ -25,12 +25,12 @@ export const metadata: Metadata = {
 };
 
 const ONGOING_AREAS = [
-  { name: "Kundrathur", area: "Kundrathur" },
-  { name: "Manali Project 01", area: "Manali" },
-  { name: "Manali Project 02", area: "Manali" },
-  { name: "Red Hills", area: "Red Hills" },
-  { name: "Kelambakkam", area: "Kelambakkam" },
-  { name: "Minjur", area: "Minjur" },
+  { name: "Varadharajapuram", area: "Varadharajapuram" },
+  { name: "Puzhal", area: "Puzhal" },
+  { name: "Mannivakkam 01", area: "Mannivakkam" },
+  { name: "Mannivakkam 02", area: "Mannivakkam" },
+  { name: "Mambakkam", area: "Mambakkam" },
+  { name: "Ambattur", area: "Ambattur" },
   { name: "Guduvanchery", area: "Guduvanchery" },
   { name: "Vengavasal", area: "Vengavasal" },
 ];
